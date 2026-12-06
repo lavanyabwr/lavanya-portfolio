@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Lavanya Agarwal — B.Tech Computer Science student at KJ Somaiya College of Engineering (2029), SIH Hackathon participant, and creator of the Heatwave Monitoring website." />
+  <title>Lavanya Agarwal — B.Tech CS &amp; Web Developer</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Lavanya Agarwal Home">
+        <span class="brand-mark">LA</span>
+        <span class="brand-text">Lavanya Agarwal</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#hackathons" class="nav-link">Hackathons</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn mobile-toggle" id="mobileToggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero section" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="status-pill">
+            <span>B.Tech Computer Science &middot; Class of 2029</span>
+          </div>
+
+          <p class="hero-name">Lavanya Agarwal</p>
+          <h1 class="hero-title">
+            Computer Science Undergrad &amp;
+            <span class="accent-underline">Web Developer</span>.
+          </h1>
+
+          <p class="hero-subtitle">
+            Studying at <strong>KJ Somaiya College of Engineering</strong> with a focus on
+            clean frontend interfaces, core programming, and relational databases.
+            Creator of the <strong>Heatwave Monitoring</strong> website and participant in the
+            <strong>Smart India Hackathon (SIH)</strong>.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              <span>View My Projects</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero-highlights">
+            <div class="highlight-item">
+              <span class="highlight-value">2029</span>
+              <span class="highlight-label">B.Tech CS Grad</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <span class="highlight-value">SIH</span>
+              <span class="highlight-label">Hackathon Participant</span>
+            </div>
+            <div class="highlight-divider" aria-hidden="true"></div>
+            <div class="highlight-item">
+              <span class="highlight-value">HTML / CSS / JS</span>
+              <span class="highlight-label">Frontend Focus</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Photo Card -->
+        <div class="hero-visual reveal">
+          <div class="photo-card">
+            <div class="photo-frame">
+              <img
+                id="profilePhoto"
+                src="assets/profile.jpg"
+                alt="Lavanya Agarwal"
+                onerror="this.onerror=null;this.src='assets/profile-placeholder.svg';"
+              />
+            </div>
+
+            <div class="photo-meta">
+              <div>
+                <p class="photo-name">Lavanya Agarwal</p>
+                <p class="photo-role">KJ Somaiya College of Engineering</p>
+              </div>
+              <label class="photo-upload-btn" for="photoInput" title="Preview your own photo">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                  <circle cx="12" cy="13" r="4"></circle>
+                </svg>
+                <span>Add Photo</span>
+              </label>
+              <input type="file" id="photoInput" accept="image/*" hidden />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Academic Background</span>
+          <h2 class="section-title">Education</h2>
+          <p class="section-desc">My academic foundation in computer science and schooling.</p>
+        </div>
+
+        <div class="edu-timeline">
+          <article class="edu-card reveal">
+            <div class="edu-badge">College</div>
+            <div class="edu-top">
+              <div>
+                <h3>KJ Somaiya College of Engineering</h3>
+                <p class="edu-degree">B.Tech in Computer Science</p>
+              </div>
+              <span class="edu-year">Graduating 2029</span>
+            </div>
+            <p class="edu-note">
+              Focusing on core computer science fundamentals, data structures, algorithms,
+              database management systems, and hands-on software development.
+            </p>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-badge edu-badge--school">Class 11th &amp; 12th</div>
+            <div class="edu-top">
+              <div>
+                <h3>GDA School</h3>
+                <p class="edu-degree">Higher Secondary Education</p>
+              </div>
+              <span class="edu-year">11th &ndash; 12th</span>
+            </div>
+            <p class="edu-note">
+              Completed senior secondary schooling with a focus on core science and mathematics
+              ahead of engineering studies.
+            </p>
+          </article>
+
+          <article class="edu-card reveal">
+            <div class="edu-badge edu-badge--school">Till Class 10th</div>
+            <div class="edu-top">
+              <div>
+                <h3>Saint Paul School, Beawar</h3>
+                <p class="edu-degree">Secondary Education</p>
+              </div>
+              <span class="edu-year">Till 10th</span>
+            </div>
+            <p class="edu-note">
+              Built a strong analytical foundation in mathematics, science, and early computing
+              skills that sparked my interest in software development.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Tech Stack</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <p class="section-desc">Languages, web technologies, databases, and developer tools I work with.</p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">{ }</span>
+              <h3>Programming</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">C</span>
+              <span class="skill-tag">C++</span>
+              <span class="skill-tag">Java</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">&lt;/&gt;</span>
+              <h3>Web Development</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">HTML</span>
+              <span class="skill-tag">CSS</span>
+              <span class="skill-tag">JavaScript</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">DB</span>
+              <h3>Database</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">PostgreSQL</span>
+              <span class="skill-tag">SQL</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-icon" aria-hidden="true">&#9881;</span>
+              <h3>Tools</h3>
+            </div>
+            <div class="skill-tags">
+              <span class="skill-tag">VS Code</span>
+              <span class="skill-tag">GitHub</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Featured Work</span>
+          <h2 class="section-title">Projects</h2>
+          <p class="section-desc">Frontend craftsmanship focused on clarity, responsiveness, and interactive UI.</p>
+        </div>
+
+        <article class="project-featured reveal">
+          <div class="project-visual">
+            <div class="heatwave-widget" aria-label="Heatwave Monitoring website preview">
+              <div class="widget-bar">
+                <span class="dot red"></span>
+                <span class="dot amber"></span>
+                <span class="dot green"></span>
+                <span class="widget-title">Heatwave Monitor &middot; Web Showcase</span>
+              </div>
+              <div class="widget-body">
+                <div class="temp-readout">
+                  <span class="temp-label">Heatwave Advisory Display</span>
+                  <span class="temp-value">43&deg;C</span>
+                  <span class="temp-alert">High Heat Zone</span>
+                </div>
+                <div class="widget-bars" aria-hidden="true">
+                  <div class="bar" style="--h: 48%"><span>08h</span></div>
+                  <div class="bar" style="--h: 64%"><span>10h</span></div>
+                  <div class="bar" style="--h: 82%"><span>12h</span></div>
+                  <div class="bar hot" style="--h: 96%"><span>14h</span></div>
+                  <div class="bar hot" style="--h: 90%"><span>16h</span></div>
+                  <div class="bar" style="--h: 68%"><span>18h</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="project-info">
+            <span class="project-tag">Frontend Web Project</span>
+            <h3>Heatwave Monitoring Website</h3>
+            <p>
+              A responsive web interface built to showcase HTML, CSS, and JavaScript skills
+              through a heatwave monitoring concept. Designed to present temperature levels,
+              advisory indicators, and interactive UI elements in a clean, readable layout.
+            </p>
+            <ul class="project-points">
+              <li>Structured semantic layout with responsive CSS grids and cards</li>
+              <li>Interactive JavaScript UI controls and dynamic visual states</li>
+              <li>Clear visual hierarchy for heatwave alerts and safety tips</li>
+            </ul>
+            <div class="project-stack">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+            </div>
+            <div class="project-links">
+              <a href="https://github.com/lavanyabwr" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                View on GitHub
+              </a>
+              <a href="#contact" class="btn btn-secondary btn-sm">
+                Ask About This Project
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Hackathons & Achievements Section -->
+    <section class="section" id="hackathons">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Competitions &amp; Teamwork</span>
+          <h2 class="section-title">Hackathons</h2>
+          <p class="section-desc">Collaborating under tight deadlines to build solutions for real problems.</p>
+        </div>
+
+        <div class="hackathon-card reveal">
+          <div class="hackathon-badge">SIH</div>
+          <div class="hackathon-content">
+            <div class="hackathon-head">
+              <h3>Smart India Hackathon (SIH) Participant</h3>
+              <span class="hackathon-tag">National-Level Hackathon</span>
+            </div>
+            <p>
+              Participated in the Smart India Hackathon (SIH), collaborating in a team environment
+              to ideate, design, and prototype a technology-driven solution for a real-world
+              problem statement under strict time constraints.
+            </p>
+            <div class="hackathon-skills">
+              <span>Rapid Prototyping</span>
+              <span>Team Collaboration</span>
+              <span>Problem Solving</span>
+              <span>Technical Presentation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Get In Touch</span>
+          <h2 class="section-title">Contact Me</h2>
+          <p class="section-desc">
+            Open to internships, hackathon teams, and software development collaborations.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info reveal">
+            <div class="contact-card">
+              <span class="contact-label">Professional Email</span>
+              <div class="contact-row">
+                <a href="mailto:lavanyabwr24@gmail.com" class="contact-value" id="emailValue">lavanyabwr24@gmail.com</a>
+                <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Copy email address">Copy</button>
+              </div>
+            </div>
+
+            <a href="https://www.linkedin.com/in/lavanya-agarwal-697bb1453/" target="_blank" rel="noopener noreferrer" class="contact-card contact-link-card">
+              <div>
+                <span class="contact-label">LinkedIn</span>
+                <span class="contact-value">linkedin.com/in/lavanya-agarwal-697bb1453</span>
+              </div>
+              <span class="arrow-icon" aria-hidden="true">&rarr;</span>
+            </a>
+
+            <a href="https://github.com/lavanyabwr" target="_blank" rel="noopener noreferrer" class="contact-card contact-link-card">
+              <div>
+                <span class="contact-label">GitHub</span>
+                <span class="contact-value">github.com/lavanyabwr</span>
+              </div>
+              <span class="arrow-icon" aria-hidden="true">&rarr;</span>
+            </a>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project collaboration, internship, etc." required />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-primary" id="submitBtn">
+                <span>Send Message</span>
+              </button>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="currentYear"></span> Lavanya Agarwal &middot; Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#hero" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
